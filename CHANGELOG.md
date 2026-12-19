@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -44,6 +44,9 @@ This release closes the following issue:
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`df59a79`](https://github.com/stdlib-js/stdlib/commit/df59a7906cc56ad1b4377f04b6e8a5a7cbacc707) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gamma/mean` [(#17198)](https://github.com/stdlib-js/stdlib/pull/17198) _(by NginxL, Athan Reines)_
 -   [`6219b20`](https://github.com/stdlib-js/stdlib/commit/6219b202e7b928a092d866c2f048ed189f5011ac) - **test:** migrate `stats/base/dists/gamma/logcdf` to ULP-based assertions [(#16305)](https://github.com/stdlib-js/stdlib/pull/16305) _(by Athan Reines)_
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - **fix:** clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
@@ -89,10 +92,11 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   NginxL
 -   Partha Das
 -   Philipp Burckhardt
 -   Siddhartha Mondal
